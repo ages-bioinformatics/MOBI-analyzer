@@ -1,0 +1,9 @@
+name: dada2
+channels:
+        - conda-forge
+        - bioconda
+dependencies:
+        - bioconductor-dada2=1.22.0
+        - r-optparse
+        - pip:
+                - bio-tool-version-manager

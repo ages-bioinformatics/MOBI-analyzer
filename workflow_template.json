@@ -1,0 +1,20 @@
+{
+    "custom-wf": {
+        "trimmomatic_args": "MINLEN:60",
+        "cutadapt_args": "-g taggtgcagagactcaatgg -A ccattgagtctctgcaccta -G ggggatagagggacttgaac -a gttcaagtccctctatcccc -n 2 -e 0.2",
+        "cutadapt_longread_args": "-g taggtgcagagactcaatgg -a ccattgagtctctgcaccta -g ggggatagagggacttgaac -a gttcaagtccctctatcccc -n 2 --trimmed-only -e 0.2",
+        "join_mode": "merge",
+        "fastq_join_args": "-m 6 -p 50",
+        "use_dada2": false,
+        "min_length": "60",
+        "max_length": "500",
+        "max_mismatch": "5",
+        "remove_chimeras": true,
+        "max_ee": "5",
+        "blast_dust": false,
+        "blast_method": "blastn",
+        "db_path": "/path/to/database",
+        "db_version": "v1.0",
+        "min_perc_identity": "0.97"
+    }
+}

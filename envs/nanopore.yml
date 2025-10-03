@@ -1,0 +1,14 @@
+name: analyser
+channels:
+        - conda-forge
+        - bioconda
+dependencies:
+        - python
+        - chopper
+        - pip:
+                - biopython
+                - matplotlib
+                - numpy
+                - cycler
+                - edlib
+                - bio-tool-version-manager
